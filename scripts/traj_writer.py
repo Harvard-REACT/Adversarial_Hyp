@@ -21,7 +21,7 @@ class Write_Trajectory:
 	    for i in range(msg.poses.size()):
 	    	if(msg.poses[i].ID == self.bot_id):
             	    nsec_timestamp = msg.header.stamp.sec*1e9 + msg.header.stamp.nsec - msg.latency
-            	    data = [nsec_timestamp*1e-9,0,msg.poses[i].position.x,msg.poses[i].position.y,msg.poses[i].position.z]
+            	    data = [nsec_timestamp*1e-9,0,msg.poses[i].position.x,msg.poses[i].position.y,msg.poses[i].position.z,msg.poses[i].orientation.x,msg.poses[i].orientation.y,msg.poses[i].orientation.z,msg.poses[i].orientation.w]
 		    
 
 if __name__ == '__main__':

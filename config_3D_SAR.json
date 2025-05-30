@@ -178,34 +178,34 @@
     "input_TX_channel_csi_fn":{
         "desc":"Forward channel csi File for each of the neighboring TX robots",
         "value":{
-            "tx0":{
-                "mac_id_val":"00:16:EA:12:34:56",
-                "mac_id":"08:BE:AC:11:A0:A9",
-                "csi_fn":"/home/eren/Adversarial_Hyp/data/tx1.dat"
-            },
             "tx1":{
-                "mac_id_val":"0:33:106:62:245:126",
-                "mac_id":"08:BE:AC:12:0E:16",
-                "csi_fn":"/home/eren/Adversarial_Hyp/data/tx2.dat"
+                "mac_id_val":"00:21:6A:3F:17:5A",
+                "mac_id":"00:21:6A:3F:17:5A",
+                "csi_fn":"/Adversarial_Hyp/data/csi_tx1.dat"
                 },
             "tx2":{
-                "mac_id_val":"0:33:106:63:23:90",
-                "mac_id":"08:BE:AC:12:0E:15",
-                "csi_fn":"/home/eren/Adversarial_Hyp/data/tx3.dat"
+                "mac_id_val":"00:21:6A:B2:6E:FA",
+                "mac_id":"00:21:6A:B2:6E:FA",
+                "csi_fn":"/Adversarial_Hyp/data/csi_tx2.dat"
+            },
+	    "tx3":{
+                "mac_id_val":"00:21:6A:B2:6E:FA",
+                "mac_id":"00:21:6A:B2:6E:FA",
+                "csi_fn":"/Adversarial_Hyp/data/csi_tx3.dat"
             }
         }
     },
     "input_RX_channel_csi_fn":{
         "desc":"Reverse channel csi File stored on the RX robot which is performing 3D SAR",
         "value":{           
-            "mac_id":"08:BE:AC:11:A0:5F",
+            "mac_id":"00:21:6A:24:7C:E2",
             "mac_id_val":"00:16:EA:12:34:56",
-            "csi_fn":"/home/eren/Adversarial_Hyp/data/rx1.dat"
+            "csi_fn":"/Adversarial_Hyp/data/csi_rx1.dat"
         }
     },
     "input_trajectory_csv_fn_rx":{
         "desc":"Trajectory fiile",
-        "value":"/home/eren/Adversarial_Hyp/data/rx_traj.csv"
+        "value":"/Adversarial_Hyp/data/rx_traj.csv"
     },
     "input_trajectory_csv_fn_tx":{
         "desc":"Trajectory file of TX_Neighbor_robot (WIP)",
@@ -213,7 +213,7 @@
     },
     "output_aoa_profile_path":{
         "desc":"AOA profile",
-        "value":"/home/eren/Adversarial_Hyp/debug"
+        "value":"/Adversarial_Hyp/debug"
     },
     "max_packets_to_process":{
         "desc":"Maximum number of csi packets to process",
@@ -233,7 +233,7 @@
     },
     "debug_dir":{
         "desc":"dir to save intermediate data files for debugging",
-        "value":"/home/eren/Adversarial_Hyp/debug"
+        "value":"/Adversarial_Hyp/debug"
     },
     "use_relative_trajectory":{
         "desc":"Flag to enable/disbale usage of relative trajectory",
@@ -241,11 +241,11 @@
     },
     "input_dir":{
         "desc":"AOA profile",
-        "value":"/home/eren/Adversarial_Hyp/data"
+        "value":"/Adversarial_Hyp/data"
     },    
     "output_dir":{
         "desc":"AOA profile",
-        "value":"/home/eren/Adversarial_Hyp/data"
+        "value":"/Adversarial_Hyp/data"
     },
     "multi_threading":{
         "desc":"Enable multi-threading during AOA profile calculation",
@@ -291,7 +291,7 @@
     },
     "top_N_magnitude":{
         "desc": "Minumum magnitude of a peak with respect to the top peak (in percentage) in order to be considered in top N peaks",
-        "value": 5
+        "value": 0
     },
     "offboard_computation":{
         "desc":"Perform computation offboard with high number of CPU cores",
@@ -302,3 +302,4 @@
         "value":true
     }
 }
+
