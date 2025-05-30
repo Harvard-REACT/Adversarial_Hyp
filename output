@@ -1,0 +1,1496 @@
+Processing trajectory type: gt
+log [Precomp]: Started Initializations
+log [Precomp]: Important FLAGS status
+  Trajectory Type = 2D
+  WiFi Channel = 104
+  Channel center frequency (GHz) = 5.52e+09
+  WiFi signal wavelength = 0.0543478
+  __FLAG_packet_threshold = true
+  __FLAG_debug = true
+  __FLAG_threading = true
+  __FLAG_interpolate_phase = false
+  __FLAG_sub_sample = false
+  __FLAG_normalize_profile = true
+  __FLAG_use_multiple_sub_carriers = false
+  __FLAG_use_relative_displacement = false
+log [Precomp]: Finished Initializations
+/home/user/Adversarial_Hyp/data/rx_traj.csv
+log [WSR_Module]: Preprocessing Displacement 
+log [WSR_Module]: Got offset 
+Vals in each pose of displacement:9
+Displacement updated
+First moving index = 6
+Last moving index = 4953
+[[-2.03402, 1.03885, 0.119576, -3.05201, ]]
+
+[4947, 1]
+
+============ Testing WSR module ==============
+log [calculate_AOA_using_csi_conjugate]: Parsing CSI Data 
+Reading from file : 
+/home/user/Adversarial_Hyp/data/csi_rx1.dat
+log [Utils]: file size : 1032423
+result: 0
+log [Utils]: Exiting CSI File Read
+log [calculate_AOA_using_csi_conjugate]: Neighbouring TX robot IDs count = 7
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:C6:BF:E6, Packet count: = 636
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:3F:17:5A, Packet count: = 612
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:90:B:6E, Packet count: = 610
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:4F:D3:E6, Packet count: = 605
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:C5:EC:C, Packet count: = 647
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:25:B6:9E, Packet count: = 652
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:6B:BC:5A, Packet count: = 669
+00:21:6A:B2:6E:FA
+00:21:6A:B2:6E:1
+00:21:6A:4F:D3:E6
+00:21:6A:4F:D3:1
+00:21:6A:4F:D3:E6
+00:21:6A:4F:D3:1
+00:21:6A:C6:BF:E6
+00:21:6A:C6:BF:1
+log [calculate_AOA_using_csi_conjugate]: Neighbouring Spoofed TX robot IDs count = 9
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:4F:D3:1, Packet count: = 453
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:C6:BF:E6, Packet count: = 954
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:3F:17:5A, Packet count: = 612
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:90:B:6E, Packet count: = 610
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:C6:BF:1, Packet count: = 318
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:4F:D3:E6, Packet count: = 1060
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:C5:EC:C, Packet count: = 647
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:25:B6:9E, Packet count: = 652
+log [calculate_AOA_using_csi_conjugate]: Detected MAC ID = 00:21:6A:6B:BC:5A, Packet count: = 669
+log [calculate_AOA_using_csi_conjugate]: Getting AOA profiles
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:4F:D3:1
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 453
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[1.67076e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [407, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [407, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [407, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [407, 30]
+
+log [Utils]: Trajectory pose count 407
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 407, Max packets used: 407
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 407
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  17
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 407,  cols = 1
+rows = 32400,  cols = 407
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 407,  cols = 1
+rows = 32400,  cols = 407
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 407,  cols = 1
+rows = 32400,  cols = 407
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 407,  cols = 1
+rows = 32400,  cols = 407
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 733 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 106.796657381616
+log [calculate_AOA_profile] Top elevation angle 1 : 0
+Phi idx = 286, theta idx = 0
+log [calculate_AOA_profile] profile variance 1 : 0.493061184883118
+log [calculate_AOA_profile] Top azimuth angle 2 : 107.799442896936
+log [calculate_AOA_profile] Top elevation angle 2 : 8.08988764044944
+Phi idx = 287, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 3 : 114.818941504178
+log [calculate_AOA_profile] Top elevation angle 3 : 0
+Phi idx = 294, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 4 : 115.821727019499
+log [calculate_AOA_profile] Top elevation angle 4 : 8.08988764044944
+Phi idx = 295, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 5 : 122.841225626741
+log [calculate_AOA_profile] Top elevation angle 5 : 0
+Phi idx = 302, theta idx = 0
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:C6:BF:E6
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 318
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[1.87195e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [286, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [286, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [286, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [286, 30]
+
+log [Utils]: Trajectory pose count 286
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 286, Max packets used: 286
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 286
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  6
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 532 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 170.974930362117
+log [calculate_AOA_profile] Top elevation angle 1 : 7.07865168539326
+Phi idx = 350, theta idx = 7
+log [calculate_AOA_profile] profile variance 1 : 0.261349827051163
+log [calculate_AOA_profile] Top azimuth angle 2 : 168.969359331476
+log [calculate_AOA_profile] Top elevation angle 2 : 15.1685393258427
+Phi idx = 348, theta idx = 15
+log [calculate_AOA_profile] Top azimuth angle 3 : 164.958217270195
+log [calculate_AOA_profile] Top elevation angle 3 : 23.2584269662921
+Phi idx = 344, theta idx = 23
+log [calculate_AOA_profile] Top azimuth angle 4 : 156.935933147632
+log [calculate_AOA_profile] Top elevation angle 4 : 28.314606741573
+Phi idx = 336, theta idx = 28
+log [calculate_AOA_profile] Top azimuth angle 5 : 148.91364902507
+log [calculate_AOA_profile] Top elevation angle 5 : 30.3370786516854
+Phi idx = 328, theta idx = 30
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:3F:17:5A
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 612
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[5.16966e-06, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [519, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [519, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [519, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [519, 30]
+
+log [Utils]: Trajectory pose count 519
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 519, Max packets used: 519
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 519
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  10
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 519,  cols = 1
+rows = 32400,  cols = 519
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 519,  cols = 1
+rows = 32400,  cols = 519
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 519,  cols = 1
+rows = 32400,  cols = 519
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 519,  cols = 1
+rows = 32400,  cols = 519
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 1185 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 102.785515320334
+log [calculate_AOA_profile] Top elevation angle 1 : 45.5056179775281
+Phi idx = 282, theta idx = 45
+log [calculate_AOA_profile] profile variance 1 : 0.0903703272342682
+log [calculate_AOA_profile] Top azimuth angle 2 : 110.807799442897
+log [calculate_AOA_profile] Top elevation angle 2 : 48.5393258426966
+Phi idx = 290, theta idx = 48
+log [calculate_AOA_profile] Top azimuth angle 3 : 94.7632311977716
+log [calculate_AOA_profile] Top elevation angle 3 : 40.4494382022472
+Phi idx = 274, theta idx = 40
+log [calculate_AOA_profile] Top azimuth angle 4 : 118.83008356546
+log [calculate_AOA_profile] Top elevation angle 4 : 50.561797752809
+Phi idx = 298, theta idx = 50
+log [calculate_AOA_profile] Top azimuth angle 5 : 88.7465181058496
+log [calculate_AOA_profile] Top elevation angle 5 : 32.3595505617978
+Phi idx = 268, theta idx = 32
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:90:B:6E
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 610
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[9.34795e-06, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [552, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [552, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [552, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [552, 30]
+
+log [Utils]: Trajectory pose count 552
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 552, Max packets used: 552
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 552
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  11
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 552,  cols = 1
+rows = 32400,  cols = 552
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 552,  cols = 1
+rows = 32400,  cols = 552
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 552,  cols = 1
+rows = 32400,  cols = 552
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 552,  cols = 1
+rows = 32400,  cols = 552
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 1249 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 112.813370473538
+log [calculate_AOA_profile] Top elevation angle 1 : 0
+Phi idx = 292, theta idx = 0
+log [calculate_AOA_profile] profile variance 1 : 0.194867983460426
+log [calculate_AOA_profile] Top azimuth angle 2 : 113.816155988858
+log [calculate_AOA_profile] Top elevation angle 2 : 8.08988764044944
+Phi idx = 293, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 3 : 120.8356545961
+log [calculate_AOA_profile] Top elevation angle 3 : 0
+Phi idx = 300, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 4 : 121.838440111421
+log [calculate_AOA_profile] Top elevation angle 4 : 8.08988764044944
+Phi idx = 301, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 5 : 116.824512534819
+log [calculate_AOA_profile] Top elevation angle 5 : 16.1797752808989
+Phi idx = 296, theta idx = 16
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:C6:BF:1
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 318
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[1.72979e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [286, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [286, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [286, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [286, 30]
+
+log [Utils]: Trajectory pose count 286
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 286, Max packets used: 286
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 286
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  6
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 286,  cols = 1
+rows = 32400,  cols = 286
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 531 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 170.974930362117
+log [calculate_AOA_profile] Top elevation angle 1 : 8.08988764044944
+Phi idx = 350, theta idx = 8
+log [calculate_AOA_profile] profile variance 1 : 0.262704461812973
+log [calculate_AOA_profile] Top azimuth angle 2 : 171.977715877437
+log [calculate_AOA_profile] Top elevation angle 2 : 0
+Phi idx = 351, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 3 : 168.969359331476
+log [calculate_AOA_profile] Top elevation angle 3 : 16.1797752808989
+Phi idx = 348, theta idx = 16
+log [calculate_AOA_profile] Top azimuth angle 4 : 164.958217270195
+log [calculate_AOA_profile] Top elevation angle 4 : 24.2696629213483
+Phi idx = 344, theta idx = 24
+log [calculate_AOA_profile] Top azimuth angle 5 : 156.935933147632
+log [calculate_AOA_profile] Top elevation angle 5 : 29.3258426966292
+Phi idx = 336, theta idx = 29
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:4F:D3:E6
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 152
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[8.21593e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [135, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [135, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [135, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [135, 30]
+
+log [Utils]: Trajectory pose count 135
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 135, Max packets used: 135
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 135
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  4
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 135,  cols = 1
+rows = 32400,  cols = 135
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 135,  cols = 1
+rows = 32400,  cols = 135
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 135,  cols = 1
+rows = 32400,  cols = 135
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 135,  cols = 1
+rows = 32400,  cols = 135
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 264 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 106.796657381616
+log [calculate_AOA_profile] Top elevation angle 1 : 0
+Phi idx = 286, theta idx = 0
+log [calculate_AOA_profile] profile variance 1 : 0.577176511287689
+log [calculate_AOA_profile] Top azimuth angle 2 : 107.799442896936
+log [calculate_AOA_profile] Top elevation angle 2 : 8.08988764044944
+Phi idx = 287, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 3 : 114.818941504178
+log [calculate_AOA_profile] Top elevation angle 3 : 0
+Phi idx = 294, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 4 : 115.821727019499
+log [calculate_AOA_profile] Top elevation angle 4 : 8.08988764044944
+Phi idx = 295, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 5 : 122.841225626741
+log [calculate_AOA_profile] Top elevation angle 5 : 0
+Phi idx = 302, theta idx = 0
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:C5:EC:C
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 647
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[1.06242e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [582, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [582, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [582, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [582, 30]
+
+log [Utils]: Trajectory pose count 582
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 582, Max packets used: 582
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 582
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  11
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 582,  cols = 1
+rows = 32400,  cols = 582
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 582,  cols = 1
+rows = 32400,  cols = 582
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 582,  cols = 1
+rows = 32400,  cols = 582
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 582,  cols = 1
+rows = 32400,  cols = 582
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 1306 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 118.83008356546
+log [calculate_AOA_profile] Top elevation angle 1 : 0
+Phi idx = 298, theta idx = 0
+log [calculate_AOA_profile] profile variance 1 : 0.0357042253017426
+log [calculate_AOA_profile] Top azimuth angle 2 : 119.83286908078
+log [calculate_AOA_profile] Top elevation angle 2 : 8.08988764044944
+Phi idx = 299, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 3 : 126.852367688022
+log [calculate_AOA_profile] Top elevation angle 3 : 0
+Phi idx = 306, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 4 : 127.855153203343
+log [calculate_AOA_profile] Top elevation angle 4 : 10.1123595505618
+Phi idx = 307, theta idx = 10
+log [calculate_AOA_profile] Top azimuth angle 5 : 119.83286908078
+log [calculate_AOA_profile] Top elevation angle 5 : 16.1797752808989
+Phi idx = 299, theta idx = 16
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:25:B6:9E
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 652
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[1.04148e-05, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [587, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [587, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [587, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [587, 30]
+
+log [Utils]: Trajectory pose count 587
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 587, Max packets used: 587
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 587
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  11
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 587,  cols = 1
+rows = 32400,  cols = 587
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 587,  cols = 1
+rows = 32400,  cols = 587
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 587,  cols = 1
+rows = 32400,  cols = 587
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 587,  cols = 1
+rows = 32400,  cols = 587
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 1315 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : -49.6378830083566
+log [calculate_AOA_profile] Top elevation angle 1 : 66.7415730337079
+Phi idx = 130, theta idx = 66
+log [calculate_AOA_profile] profile variance 1 : 0.184248402714729
+log [calculate_AOA_profile] Top azimuth angle 2 : -41.6155988857939
+log [calculate_AOA_profile] Top elevation angle 2 : 65.7303370786517
+Phi idx = 138, theta idx = 65
+log [calculate_AOA_profile] Top azimuth angle 3 : -57.6601671309192
+log [calculate_AOA_profile] Top elevation angle 3 : 66.7415730337079
+Phi idx = 122, theta idx = 66
+log [calculate_AOA_profile] Top azimuth angle 4 : -33.5933147632312
+log [calculate_AOA_profile] Top elevation angle 4 : 64.7191011235955
+Phi idx = 146, theta idx = 64
+log [calculate_AOA_profile] Top azimuth angle 5 : -65.6824512534819
+log [calculate_AOA_profile] Top elevation angle 5 : 66.7415730337079
+Phi idx = 114, theta idx = 66
+log [test_csi_data]: Completed Testing CSI data
+log [calculate_AOA_using_csi_conjugate]: =========================
+log [calculate_AOA_using_csi_conjugate]: Profile for RX_SAR_robot MAC-ID: 00:21:6A:24:7C:E2, TX_Neighbor_robot MAC-ID: 00:21:6A:6B:BC:5A
+log [calculate_AOA_using_csi_conjugate]: Packets for TX_Neighbor_robot collected by RX_SAR_robot : 669
+log [calculate_AOA_using_csi_conjugate]: Getting Raw CSI data
+log [calculate_AOA_using_csi_conjugate]: Calculating Complex conjugate product
+timestamp diff variance:[[7.39425e-06, ]]
+
+log [calculate_AOA_using_csi_conjugate]: corrected CFO 
+log [calculate_AOA_using_csi_conjugate]: Removing unused csi data
+log [calculate_AOA_using_csi_conjugate]: Slicing CSI timestamps
+log [calculate_AOA_using_csi_conjugate]: interpolating the displacement and csi 
+Size of displacement cols:[4947, 4]
+
+log [calculate_AOA_using_csi_conjugate]: PoseList after interpolation  = [569, 4]
+
+log [calculate_AOA_using_csi_conjugate]: CSI_packets_used = [569, 1]
+
+log [calculate_AOA_using_csi_conjugate]: pose_list size  = [569, 4]
+
+log [calculate_AOA_using_csi_conjugate]: h_list size  = [569, 30]
+
+log [Utils]: Trajectory pose count 569
+log [calculate_AOA_profile]: Calculating AOA profile...
+log [compute_conjugate_profile_bartlett_multithread] Total packets: 569, Max packets used: 569
+log [compute_conjugate_profile_bartlett_multithread] : get lambda and phi
+log [compute_conjugate_profile_bartlett_multithread] : get yaw, pitch and rho values
+ Time elapsed for repmat operation: 0
+log [compute_conjugate_profile_bartlett_multithread] : Element-wise sin and cos for theta,pitch
+Computing e_term_prod....
+Yaw list rows: 569
+Yaw list cols: 1
+ Time elapsed for eterm_prod and eterm_exp:  11
+Subcarrier : 14
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 569,  cols = 1
+rows = 32400,  cols = 569
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 15
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 569,  cols = 1
+rows = 32400,  cols = 569
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 16
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 569,  cols = 1
+rows = 32400,  cols = 569
+beta profile rows = 90,  beta profile cols = 360
+Subcarrier : 17
+log [compute_conjugate_profile_bartlett_multithread] : getting profile using matmul
+rows = 569,  cols = 1
+rows = 32400,  cols = 569
+beta profile rows = 90,  beta profile cols = 360
+log [compute_conjugate_profile_bartlett_multithread] : Getting transpose and returning profile
+log [compute_conjugate_profile_bartlett_multithread] Computation spent 1298 ms
+log [calculate_AOA_profile] Top azimuth angle 1 : 137.883008356546
+log [calculate_AOA_profile] Top elevation angle 1 : 0
+Phi idx = 317, theta idx = 0
+log [calculate_AOA_profile] profile variance 1 : 0.0700325220823288
+log [calculate_AOA_profile] Top azimuth angle 2 : 136.880222841226
+log [calculate_AOA_profile] Top elevation angle 2 : 8.08988764044944
+Phi idx = 316, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 3 : 129.860724233983
+log [calculate_AOA_profile] Top elevation angle 3 : 0
+Phi idx = 309, theta idx = 0
+log [calculate_AOA_profile] Top azimuth angle 4 : 128.857938718663
+log [calculate_AOA_profile] Top elevation angle 4 : 8.08988764044944
+Phi idx = 308, theta idx = 8
+log [calculate_AOA_profile] Top azimuth angle 5 : 145.905292479109
+log [calculate_AOA_profile] Top elevation angle 5 : 0
+Phi idx = 325, theta idx = 0
+log [test_csi_data]: Completed Testing CSI data
+============ Test complete ==============
+Getting AOA profile stats for TX Neighbor robots
+-----------------------------
+00:21:6A:6B:BC:5A
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:6B:BC:5A",
+        "Name": "tx11",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 569,
+        "Reverse_channel_packets": 669,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.446104,
+        "time(sec)": 1.3131502866744995
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.0700325220823288,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 133.2899169921875,
+                "azimuth_error": 102.37564849853516,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 137.8830108642578,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0019445459574012288
+            },
+            "2": {
+                "Total_AOA_Error": 129.06182861328125,
+                "azimuth_error": 103.37843322753906,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 136.88021850585938,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.0018863024861544128
+            },
+            "3": {
+                "Total_AOA_Error": 139.54617309570313,
+                "azimuth_error": 110.39793395996094,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 129.8607177734375,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.001672878244447512
+            },
+            "4": {
+                "Total_AOA_Error": 135.57276916503906,
+                "azimuth_error": 111.40071868896484,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 128.85794067382813,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.001564693078172881
+            },
+            "5": {
+                "Total_AOA_Error": 127.23202514648438,
+                "azimuth_error": 94.3533706665039,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 145.90528869628906,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.001459111326746462
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:25:B6:9E
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:25:B6:9E",
+        "Name": "tx02",
+        "groundtruth_azimuth": 94.3572496921921,
+        "groundtruth_elevation": 70.27578228581186,
+        "groundtruth_position": {
+            "x": -2.4200000762939453,
+            "y": 2.6500000953674316,
+            "z": 0.7200000286102295
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 587,
+        "Reverse_channel_packets": 652,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.446104,
+        "time(sec)": 1.3300784826278687
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.1842484027147293,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 144.0384979248047,
+                "azimuth_error": 143.99513244628906,
+                "elevation_error": 3.534210205078125,
+                "estimated_azimuth": -49.637882232666016,
+                "estimated_elevation": 66.74156951904297,
+                "magnitude": 0.0009875491102090286
+            },
+            "2": {
+                "Total_AOA_Error": 136.04879760742188,
+                "azimuth_error": 135.97283935546875,
+                "elevation_error": 4.545440673828125,
+                "estimated_azimuth": -41.6156005859375,
+                "estimated_elevation": 65.73033905029297,
+                "magnitude": 0.00097027366290518
+            },
+            "3": {
+                "Total_AOA_Error": 152.05848693847656,
+                "azimuth_error": 152.0174102783203,
+                "elevation_error": 3.534210205078125,
+                "estimated_azimuth": -57.6601676940918,
+                "estimated_elevation": 66.74156951904297,
+                "magnitude": 0.0009664624594288492
+            },
+            "4": {
+                "Total_AOA_Error": 128.0711669921875,
+                "azimuth_error": 127.9505615234375,
+                "elevation_error": 5.556678771972656,
+                "estimated_azimuth": -33.59331512451172,
+                "estimated_elevation": 64.71910095214844,
+                "magnitude": 0.0009347715041894057
+            },
+            "5": {
+                "Total_AOA_Error": 160.07872009277344,
+                "azimuth_error": 160.03970336914063,
+                "elevation_error": 3.534210205078125,
+                "estimated_azimuth": -65.68244934082031,
+                "estimated_elevation": 66.74156951904297,
+                "magnitude": 0.0008983408616566794
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:C5:EC:C
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:C5:EC:C",
+        "Name": "tx06",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 582,
+        "Reverse_channel_packets": 647,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.438928,
+        "time(sec)": 1.321996808052063
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.035704225301742554,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 148.42617797851563,
+                "azimuth_error": 121.42857360839844,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 118.83008575439453,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0024574364040214113
+            },
+            "2": {
+                "Total_AOA_Error": 143.08119201660156,
+                "azimuth_error": 120.42578887939453,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 119.83287048339844,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.002296022810620702
+            },
+            "3": {
+                "Total_AOA_Error": 141.9380645751953,
+                "azimuth_error": 113.40628814697266,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 126.85237121582031,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0015765495632723175
+            },
+            "4": {
+                "Total_AOA_Error": 135.2625732421875,
+                "azimuth_error": 112.40350341796875,
+                "elevation_error": 75.24237060546875,
+                "estimated_azimuth": 127.85515594482422,
+                "estimated_elevation": 10.112360000610352,
+                "magnitude": 0.001565144295886215
+            },
+            "5": {
+                "Total_AOA_Error": 138.87960815429688,
+                "azimuth_error": 120.42578887939453,
+                "elevation_error": 69.17495727539063,
+                "estimated_azimuth": 119.83287048339844,
+                "estimated_elevation": 16.17977523803711,
+                "magnitude": 0.0013078385870987294
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:4F:D3:E6
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:4F:D3:E6",
+        "Name": "tx04",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 135,
+        "Reverse_channel_packets": 152,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.39286,
+        "time(sec)": 0.2680504322052002
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.5771765112876892,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 158.42202758789063,
+                "azimuth_error": 133.46200561523438,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 106.7966537475586,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0012673606486387368
+            },
+            "2": {
+                "Total_AOA_Error": 153.34698486328125,
+                "azimuth_error": 132.45921325683594,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 107.79944610595703,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.0010660243935373408
+            },
+            "3": {
+                "Total_AOA_Error": 151.72525024414063,
+                "azimuth_error": 125.4397201538086,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 114.81893920898438,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0008757541242893725
+            },
+            "4": {
+                "Total_AOA_Error": 146.4732208251953,
+                "azimuth_error": 124.43693542480469,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 115.82172393798828,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.0007805663411281146
+            },
+            "5": {
+                "Total_AOA_Error": 145.16294860839844,
+                "azimuth_error": 117.41743469238281,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 122.84122467041016,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0007411119800195922
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:C6:BF:1
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:C6:BF:1",
+        "Name": "z071",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 286,
+        "Reverse_channel_packets": 318,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.39286,
+        "time(sec)": 0.5387833118438721
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.262704461812973,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 103.77904510498047,
+                "azimuth_error": 69.28372955322266,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 170.9749298095703,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.001382860520133314
+            },
+            "2": {
+                "Total_AOA_Error": 109.30561065673828,
+                "azimuth_error": 68.28094482421875,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 171.97772216796875,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0013657905668554868
+            },
+            "3": {
+                "Total_AOA_Error": 99.33448028564453,
+                "azimuth_error": 71.28929901123047,
+                "elevation_error": 69.17495727539063,
+                "estimated_azimuth": 168.9693603515625,
+                "estimated_elevation": 16.17977523803711,
+                "magnitude": 0.0013585606995515454
+            },
+            "4": {
+                "Total_AOA_Error": 96.96155548095703,
+                "azimuth_error": 75.30044555664063,
+                "elevation_error": 61.08506774902344,
+                "estimated_azimuth": 164.95822143554688,
+                "estimated_elevation": 24.269662857055664,
+                "magnitude": 0.0011702430379534985
+            },
+            "5": {
+                "Total_AOA_Error": 100.40872192382813,
+                "azimuth_error": 83.32272338867188,
+                "elevation_error": 56.02888488769531,
+                "estimated_azimuth": 156.93592834472656,
+                "estimated_elevation": 29.325841903686523,
+                "magnitude": 0.0007460195834047037
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:90:B:6E
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:90:B:6E",
+        "Name": "tx12",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 552,
+        "Reverse_channel_packets": 610,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.39286,
+        "time(sec)": 1.2633376121520996
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.19486798346042633,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 153.3875274658203,
+                "azimuth_error": 127.4452896118164,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 112.81336975097656,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0036945612799298587
+            },
+            "2": {
+                "Total_AOA_Error": 148.18084716796875,
+                "azimuth_error": 126.4425048828125,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 113.81615447998047,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.003002569128608648
+            },
+            "3": {
+                "Total_AOA_Error": 146.78993225097656,
+                "azimuth_error": 119.42300415039063,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 120.83565521240234,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0021154138788879637
+            },
+            "4": {
+                "Total_AOA_Error": 141.39732360839844,
+                "azimuth_error": 118.42021942138672,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 121.83843994140625,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.001765987088385766
+            },
+            "5": {
+                "Total_AOA_Error": 141.49615478515625,
+                "azimuth_error": 123.43414306640625,
+                "elevation_error": 69.17495727539063,
+                "estimated_azimuth": 116.82451629638672,
+                "estimated_elevation": 16.17977523803711,
+                "magnitude": 0.0013519723568865656
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:3F:17:5A
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:3F:17:5A",
+        "Name": "tx10",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 519,
+        "Reverse_channel_packets": 612,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.341412,
+        "time(sec)": 1.1986291408538818
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.09037032723426819,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 143.13217163085938,
+                "azimuth_error": 137.47314453125,
+                "elevation_error": 39.8491096496582,
+                "estimated_azimuth": 102.78551483154297,
+                "estimated_elevation": 45.505619049072266,
+                "magnitude": 0.002028738721402964
+            },
+            "2": {
+                "Total_AOA_Error": 134.5841827392578,
+                "azimuth_error": 129.45086669921875,
+                "elevation_error": 36.81540298461914,
+                "estimated_azimuth": 110.80780029296875,
+                "estimated_elevation": 48.53932571411133,
+                "magnitude": 0.0018226842045460203
+            },
+            "3": {
+                "Total_AOA_Error": 152.2675323486328,
+                "azimuth_error": 145.49542236328125,
+                "elevation_error": 44.90528869628906,
+                "estimated_azimuth": 94.76322937011719,
+                "estimated_elevation": 40.449440002441406,
+                "magnitude": 0.0018134647896690202
+            },
+            "4": {
+                "Total_AOA_Error": 126.31487274169922,
+                "azimuth_error": 121.42857360839844,
+                "elevation_error": 34.792930603027344,
+                "estimated_azimuth": 118.83008575439453,
+                "estimated_elevation": 50.561798095703125,
+                "magnitude": 0.0014004364429259708
+            },
+            "5": {
+                "Total_AOA_Error": 160.5129852294922,
+                "azimuth_error": 151.51214599609375,
+                "elevation_error": 52.99517822265625,
+                "estimated_azimuth": 88.74652099609375,
+                "estimated_elevation": 32.35955047607422,
+                "magnitude": 0.0012093867939353701
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:C6:BF:E6
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:C6:BF:E6",
+        "Name": "tx07",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 286,
+        "Reverse_channel_packets": 318,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.063136,
+        "time(sec)": 0.5394880175590515
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.2613498270511627,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 104.53410339355469,
+                "azimuth_error": 69.28372955322266,
+                "elevation_error": 78.27607727050781,
+                "estimated_azimuth": 170.9749298095703,
+                "estimated_elevation": 7.0786519050598145,
+                "magnitude": 0.0012827553624227793
+            },
+            "2": {
+                "Total_AOA_Error": 100.04131317138672,
+                "azimuth_error": 71.28929901123047,
+                "elevation_error": 70.18618774414063,
+                "estimated_azimuth": 168.9693603515625,
+                "estimated_elevation": 15.168539047241211,
+                "magnitude": 0.0012476555941528145
+            },
+            "3": {
+                "Total_AOA_Error": 97.6017837524414,
+                "azimuth_error": 75.30044555664063,
+                "elevation_error": 62.0963020324707,
+                "estimated_azimuth": 164.95822143554688,
+                "estimated_elevation": 23.258426666259766,
+                "magnitude": 0.0010783039624454505
+            },
+            "4": {
+                "Total_AOA_Error": 100.97649383544922,
+                "azimuth_error": 83.32272338867188,
+                "elevation_error": 57.040122985839844,
+                "estimated_azimuth": 156.93592834472656,
+                "estimated_elevation": 28.314607620239258,
+                "magnitude": 0.0007394375459524446
+            },
+            "5": {
+                "Total_AOA_Error": 106.63420104980469,
+                "azimuth_error": 91.34500885009766,
+                "elevation_error": 55.01765060424805,
+                "estimated_azimuth": 148.9136505126953,
+                "estimated_elevation": 30.337078094482422,
+                "magnitude": 0.0005393030423451963
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+-----------------------------
+00:21:6A:4F:D3:1
+{
+    "a_INFO_Transmitting_robot": {
+        "MAC_ID": "00:21:6A:4F:D3:1",
+        "Name": "z041",
+        "groundtruth_azimuth": -119.74134010985702,
+        "groundtruth_elevation": 85.35472568047871,
+        "groundtruth_position": {
+            "x": -3.7300000190734863,
+            "y": -1.4900000095367432,
+            "z": 0.3499999940395355
+        }
+    },
+    "b_INFO_Receiving_robot": {
+        "displacement_type": "2D",
+        "estimated_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "groundtruth_start_position": {
+            "x": -2.034022569656372,
+            "y": 1.0388481616973877,
+            "yaw": -3.0520060062408447,
+            "z": 0.11957552284002304
+        },
+        "id": 1
+    },
+    "c_INFO_Performance": {
+        "Forward_channel_packets": 0,
+        "Packets_Used": 407,
+        "Reverse_channel_packets": 453,
+        "azimuth_profile_resolution": 360,
+        "elevation_profile_resolution": 90,
+        "memory(GB)": 8.063136,
+        "time(sec)": 0.7427915930747986
+    },
+    "d_INFO_AOA_profile": {
+        "Peaks_above_threshold": 5,
+        "Profile_variance": 0.4930611848831177,
+        "Top_N_peaks": {
+            "1": {
+                "Total_AOA_Error": 158.42202758789063,
+                "azimuth_error": 133.46200561523438,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 106.7966537475586,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.001504928052867283
+            },
+            "2": {
+                "Total_AOA_Error": 153.34698486328125,
+                "azimuth_error": 132.45921325683594,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 107.79944610595703,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.0012667460993682467
+            },
+            "3": {
+                "Total_AOA_Error": 151.72525024414063,
+                "azimuth_error": 125.4397201538086,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 114.81893920898438,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.0010471604670572463
+            },
+            "4": {
+                "Total_AOA_Error": 146.4732208251953,
+                "azimuth_error": 124.43693542480469,
+                "elevation_error": 77.26483917236328,
+                "estimated_azimuth": 115.82172393798828,
+                "estimated_elevation": 8.089887619018555,
+                "magnitude": 0.0009335916606628315
+            },
+            "5": {
+                "Total_AOA_Error": 145.16294860839844,
+                "azimuth_error": 117.41743469238281,
+                "elevation_error": 85.35472869873047,
+                "estimated_azimuth": 122.84122467041016,
+                "estimated_elevation": 0.0,
+                "magnitude": 0.000820169379307748
+            }
+        },
+        "Top_N_threshold": 25
+    }
+}
+Completed
+{b'tx07': [[0.2613498270511627], [170.97493036211694, 168.9693593314763, 164.95821727019495, 156.93593314763228, 148.9136490250696], [7.0786516853932575, 15.168539325842698, 23.258426966292134, 28.31460674157303, 30.337078651685395], [5.0]], b'tx10': [[0.09037032723426819], [102.78551532033426, 110.80779944289692, 94.76323119777156, 118.83008356545962, 88.74651810584956], [45.5056179775281, 48.53932584269663, 40.44943820224719, 50.56179775280899, 32.359550561797754], [5.0]], b'z041': [[0.4930611848831177], [106.79665738161559, 107.7994428969359, 114.81894150417826, 115.8217270194986, 122.8412256267409], [0.0, 8.089887640449438, 0.0, 8.089887640449438, 0.0], [5.0]], b'z071': [[0.262704461812973], [170.97493036211694, 171.97771587743733, 168.9693593314763, 164.95821727019495, 156.93593314763228], [8.089887640449438, 0.0, 16.179775280898877, 24.269662921348313, 29.325842696629213], [5.0]], b'tx04': [[0.5771765112876892], [106.79665738161559, 107.7994428969359, 114.81894150417826, 115.8217270194986, 122.8412256267409], [0.0, 8.089887640449438, 0.0, 8.089887640449438, 0.0], [5.0]], b'tx06': [[0.035704225301742554], [118.83008356545962, 119.83286908077993, 126.85236768802224, 127.85515320334262, 119.83286908077993], [0.0, 8.089887640449438, 0.0, 10.112359550561797, 16.179775280898877], [5.0]], b'tx02': [[0.1842484027147293], [-49.63788300835655, -41.61559888579387, -57.660167130919234, -33.59331476323122, -65.6824512534819], [66.74157303370787, 65.73033707865169, 66.74157303370787, 64.71910112359551, 66.74157303370787], [5.0]], b'tx12': [[0.19486798346042633], [112.81337047353756, 113.81615598885789, 120.83565459610026, 121.83844011142057, 116.82451253481892], [0.0, 8.089887640449438, 0.0, 8.089887640449438, 16.179775280898877], [5.0]], b'tx11': [[0.0700325220823288], [137.88300835654593, 136.88022284122562, 129.86072423398326, 128.85793871866295, 145.90529247910862], [0.0, 8.089887640449438, 0.0, 8.089887640449438, 0.0], [5.0]]}
+Robto tx02: 1.0
+Robto tx04: 0.0
+Robto tx06: 0.0009185003178802887
+Robto tx07: 0.08783935139655784
+Robto tx10: 0.8837719686288983
+Robto tx11: 0.05305342820713666
+Robto tx12: 0.0001246008566254752
+Robto z041: 0.0
+Robto z071: 0.0888428416466618

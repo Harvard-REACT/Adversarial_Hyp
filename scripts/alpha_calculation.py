@@ -6,6 +6,7 @@ import wsr_module # type: ignore
 
 import numpy as np
 import scipy.stats as stats # type: ignore
+import matplotlib.pyplot as plt
 
 from typing import TypedDict, Dict, List
 
@@ -50,6 +51,12 @@ def calculate_alpha_helper(tx_aoa_dict: Dict[str, TxAOA], robot_ids: List[str], 
     elevation_data: List[float] = []
     parsed_robot_ids: List[str] = []
 
+    peaks = 10
+    for robot_id, val in tx_aoa_dict.items():
+        if int(val["num_top_peaks"]) < peaks:
+            peaks = int(val["num_top_peaks"])
+    min_num_peaks = max(min_num_peaks, peaks)
+
     for robot_id, val in tx_aoa_dict.items():
         azimuth_data.append(sorted(val["azimuth"][0 : min_num_peaks])) # type: ignore
         elevation_data.append(sorted(val["elevation"][0 : min_num_peaks])) # type: ignore
@@ -84,8 +91,13 @@ def calculate_alpha_helper(tx_aoa_dict: Dict[str, TxAOA], robot_ids: List[str], 
     alpha_values_sorted: List[float] = [x for _, x in sorted(zip(parsed_robot_ids, alpha_values))]
     
     for robot, alpha in zip(sorted(parsed_robot_ids), alpha_values_sorted):
-        print(f"Robto {robot}: {alpha}") # don't touch, must be robto
+        if alpha != dummy_mean:
+            print(f"Robto {robot}: {alpha}") # don't touch, must be robto
     
+    print(sorted(parsed_robot_ids))
+    plt.imshow(similarity_mat) # type: ignore
+    plt.show() # type: ignore
+
     return alpha_values_sorted
 
 if __name__ == "__main__":
