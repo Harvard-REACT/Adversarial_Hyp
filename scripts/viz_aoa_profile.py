@@ -26,15 +26,32 @@ def main():
     z_data = pd.read_csv(args.file).T
 
     #Reference: https://plotly.com/python/mixed-subplots/
+    # fig = make_subplots(
+    #                 rows=1, cols=2,
+    #                 specs=[[{"type": "surface"},{"type": "heatmap"}]])
     fig = make_subplots(
-                    rows=1, cols=2,
-                    specs=[[{"type": "surface"},{"type": "heatmap"}]])
+                    rows=1, cols=1,
+                    specs=[[{"type": "surface"}]])
 
 
-    fig.add_trace(go.Surface(z=z_data.values,x=x_val,y=y_val),row=1, col=1)
-    fig.add_trace(go.Heatmap(z=z_data.values,x=x_val,y=y_val),row=1, col=2)
-    fig.update_layout(title='AOA profile', xaxis_title="Azimuth angle(Degrees)", yaxis_title="Elevation angle (degrees)",)
+    fig.add_trace(go.Surface(z=z_data.values,x=x_val,y=y_val, showscale=False),row=1, col=1)
+    # fig.add_trace(go.Heatmap(z=z_data.values,x=x_val,y=y_val),row=1, col=2)
+    fig.update_layout(
+        # title=f'AOA profile {args.file}',
+        scene=dict(  # For 3D surface (subplot 1)
+            xaxis=dict(visible=False),
+            yaxis=dict(visible=False),
+            zaxis=dict(visible=False),
+            camera=dict(
+                eye=dict(x=0, y=0, z=2),  # Camera positioned directly above
+                up=dict(x=0, y=1, z=0)    # Ensure proper "up" orientation
+            )
+        ),
+        showlegend=False,
+        margin=dict(l=0, r=0, t=0, b=0),  # Remove all outer margins
+    )
     fig.show()
+    fig.write_image(f"/home/user/Adversarial_Hyp/trust_values/aoa_profile_{args.file.split('/')[-1][:-4]}.pdf", format="pdf")
 
     # X = np.arange(0, 2*args.nphi-1, 1).flatten()
     # Y = np.arange(0, args.ntheta-1, 1).flatten()
